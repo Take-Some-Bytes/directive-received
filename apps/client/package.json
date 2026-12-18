@@ -6,9 +6,10 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",
-    "check": "tsc --noEmit"
+    "check": "biome check --write ./src && tsc --noEmit"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.6.11",
     "typescript": "~7.0.2",
     "vite": "^8.4.3"
   }

@@ -1,3 +1,3 @@
-import { Vector2d } from "math"
+import { Vector2d } from "math";
 
-console.debug(new Vector2d(3, 4))
+console.debug(new Vector2d(3, 4));

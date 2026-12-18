@@ -10,9 +10,10 @@
   "type": "module",
   "main": "dist/index.js",
   "scripts": {
-    "check": "tsc --noEmit"
+    "check": "biome check --write ./src && tsc --noEmit"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.6.11",
     "typescript": "~7.0.2"
   }
 }
