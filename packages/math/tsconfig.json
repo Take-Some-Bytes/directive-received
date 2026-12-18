@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "target": "es2023",
+    "module": "nodenext",
+    "allowArbitraryExtensions": true,
+    "rewriteRelativeImportExtensions": true,
+  },
+  "include": ["src"],
+  "composite": true,
+}

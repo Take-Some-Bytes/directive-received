@@ -1,0 +1,16 @@
+{
+  "name": "directive-received",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A multiplayer web game",
+  "license": "AGPL-3.0-only",
+  "author": {
+    "name": "Haoting Cheng (Take-Some-Bytes)",
+    "email": "haoting.chg@gmail.com"
+  },
+  "type": "module",
+  "workspaces": [
+    "./apps/*",
+    "./packages/*"
+  ]
+}
