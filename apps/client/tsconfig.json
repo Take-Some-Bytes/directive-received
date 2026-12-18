@@ -14,7 +14,12 @@
     "verbatimModuleSyntax": true,
     "moduleDetection": "force",
     "noEmit": true,
+
+    /* Projects */
+    "composite": true
   },
   "include": ["src"],
-  "composite": true
+  "references": [
+    { "path": "../../packages/math" }
+  ],
 }

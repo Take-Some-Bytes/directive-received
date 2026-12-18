@@ -5,7 +5,13 @@
     "module": "nodenext",
     "allowArbitraryExtensions": true,
     "rewriteRelativeImportExtensions": true,
+
+    /* Emit */
+    "rootDir": "src",
+    "outDir": "dist",
+
+    /* Projects */
+    "composite": true
   },
   "include": ["src"],
-  "composite": true,
 }
