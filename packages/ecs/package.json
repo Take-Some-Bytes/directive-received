@@ -8,7 +8,7 @@
     "email": "haoting.chg@gmail.com"
   },
   "type": "module",
-  "main": "dist/world.js",
+  "main": "dist/index.js",
   "scripts": {
     "check": "biome check --write ./src && tsc --noEmit"
   },
