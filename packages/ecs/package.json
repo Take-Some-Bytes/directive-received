@@ -1,0 +1,19 @@
+{
+  "name": "ecs",
+  "version": "0.1.0",
+  "description": "ECS library implemented with sparse sets",
+  "license": "MIT",
+  "author": {
+    "name": "Haoting Cheng (Take-Some-Bytes)",
+    "email": "haoting.chg@gmail.com"
+  },
+  "type": "module",
+  "main": "dist/world.js",
+  "scripts": {
+    "check": "biome check --write ./src && tsc --noEmit"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "typescript": "~7.0.2"
+  }
+}
