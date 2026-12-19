@@ -1,18 +1,10 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
-  "extends": "../../tsconfig.base.json",
+  "extends": "../tsconfig.packages.json",
   "compilerOptions": {
-    "target": "es2023",
-    "module": "nodenext",
-    "allowArbitraryExtensions": true,
-    "rewriteRelativeImportExtensions": true,
-
     /* Emit */
     "rootDir": "src",
     "outDir": "dist",
-
-    /* Projects */
-    "composite": true
   },
   "include": ["src"],
 }

@@ -8,6 +8,9 @@
     "email": "haoting.chg@gmail.com"
   },
   "type": "module",
+  "scripts": {
+    "tsbuild": "tsc -b"
+  },
   "workspaces": [
     "./apps/*",
     "./packages/*"

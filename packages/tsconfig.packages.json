@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "target": "es2023",
+    "module": "nodenext",
+    "allowArbitraryExtensions": true,
+    "rewriteRelativeImportExtensions": true,
+
+    /* Projects */
+    "composite": true
+  },
+}
