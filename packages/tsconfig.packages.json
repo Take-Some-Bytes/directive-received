@@ -7,7 +7,6 @@
     "allowArbitraryExtensions": true,
     "rewriteRelativeImportExtensions": true,
 
-    /* Projects */
     "composite": true
   },
 }
