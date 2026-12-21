@@ -1,0 +1,23 @@
+{
+  "name": "server",
+  "version": "0.1.0",
+  "description": "Server app for Directive Received",
+  "license": "AGLP-3.0-only",
+  "author": {
+    "name": "Haoting Cheng (Take-Some-Bytes)",
+    "email": "haoting.chg@gmail.com"
+  },
+  "type": "module",
+  "scripts": {
+    "check": "biome check --write ./src && tsc --noEmit"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/ws": "^8.18.2",
+    "typescript": "~7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ws": "^8.23.4"
+  }
+}
