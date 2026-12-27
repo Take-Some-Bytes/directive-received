@@ -1,6 +1,6 @@
 # Common folders & files: node_modules, build files
 **/node_modules/
 **/dist/
-**/tsconfig.tsbuildinfo
+**/*.tsbuildinfo
 
 *.sublime-workspace
