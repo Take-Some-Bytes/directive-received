@@ -11,6 +11,7 @@
   "main": "dist/index.js",
   "scripts": {
     "check": "biome check --write && tsc --noEmit",
+    "clean": "node scripts/clean.js",
     "test": "tsc --noEmit && jasmine"
   },
   "devDependencies": {
