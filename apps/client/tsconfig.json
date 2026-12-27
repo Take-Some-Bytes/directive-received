@@ -19,7 +19,7 @@
   },
   "include": ["src"],
   "references": [
-    { "path": "../../packages/ecs" },
+    { "path": "../../packages/ecs/tsconfig.build.json" },
     { "path": "../../packages/math" }
   ],
 }

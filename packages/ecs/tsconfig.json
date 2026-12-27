@@ -2,8 +2,11 @@
   "$schema": "https://json.schemastore.org/tsconfig",
   "extends": "../tsconfig.packages.json",
   "compilerOptions": {
-    "rootDir": "src",
-    "outDir": "dist",
+    "rootDirs": ["src", "spec"],
+    "types": ["node", "jasmine"],
+
+    "noEmit": true
   },
-  "include": ["src"],
+  "include": ["src", "spec"],
+  "exclude": ["scripts"]
 }
