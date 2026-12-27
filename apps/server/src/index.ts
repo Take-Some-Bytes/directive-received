@@ -3,9 +3,7 @@ import { PORT } from "./config.ts";
 
 const wss = new WebSocketServer({ port: PORT });
 const initialState = {
-  entities: [
-    { position: [2, 3] }
-  ]
+  entities: [{ position: [2, 3] }],
 };
 
 wss.on("connection", (ws) => {
@@ -32,7 +30,7 @@ wss.on("connection", (ws) => {
 
         console.log(`new player: ${playerName}`);
 
-        ws.send(`server-hello:${JSON.stringify(initialState)}`)
+        ws.send(`server-hello:${JSON.stringify(initialState)}`);
       } else {
         console.error(
           `Unexpected event that is not client-hello: ${eventName}`,
