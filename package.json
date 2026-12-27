@@ -9,10 +9,15 @@
   },
   "type": "module",
   "scripts": {
+    "clean": "node scripts/clean.js",
+    "check": "biome check --write ./scripts",
     "tsbuild": "tsc -b"
   },
   "workspaces": [
     "./apps/*",
     "./packages/*"
-  ]
+  ],
+  "devDependencies": {
+    "glob": "^15.0.16"
+  }
 }

@@ -2,6 +2,6 @@
   "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
   "extends": "//",
   "files": {
-    "includes": ["src/**/*.ts", "spec/**/*.ts", "scripts/*.js"]
+    "includes": ["src/**/*.ts", "spec/**/*.ts"]
   }
 }
