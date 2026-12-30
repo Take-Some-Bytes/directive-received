@@ -48,6 +48,13 @@ export default class Entity {
     return this;
   }
 
+  /**
+   * Check whether this entity has the given component assigned.
+   */
+  public has(component: Constructor<EcsComponent>): boolean {
+    return this._world.hasComponent(component, this);
+  }
+
   public get<C extends EcsComponent>(component: Constructor<C>): C {
     return this._world.getComponent(component, this);
   }

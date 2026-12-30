@@ -65,6 +65,16 @@ export default class EcsWorld {
     this._getComponentSparseMap(component).insert(entity, data);
   }
 
+  /**
+   * Check whether the given entity has the given component assigned.
+   */
+  public hasComponent(
+    component: Constructor<EcsComponent>,
+    entity: Entity,
+  ): boolean {
+    return this._getComponentSparseMap(component).has(entity);
+  }
+
   public getComponent<C extends EcsComponent>(
     component: Constructor<C>,
     entity: Entity,
