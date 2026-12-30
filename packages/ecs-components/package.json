@@ -1,0 +1,23 @@
+{
+  "name": "ecs-components",
+  "version": "0.1.0",
+  "description": "Shared ECS components between client and server",
+  "license": "MIT",
+  "author": {
+    "name": "Haoting Cheng (Take-Some-Bytes)",
+    "email": "haoting.chg@gmail.com"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "check": "biome check --write ./src && tsc --noEmit"
+  },
+  "dependences": {
+    "ecs": "^0.1.0",
+    "math": "^0.1.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "typescript": "~7.0.2"
+  }
+}
