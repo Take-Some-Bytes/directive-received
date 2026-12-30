@@ -1,7 +1,9 @@
 import Entity from "./entity.ts";
 import SparseMap from "./sparsemap.ts";
 
-export abstract class EcsComponent {}
+export abstract class EcsComponent {
+  protected MARKER: symbol = Symbol("ecs:component");
+}
 
 // biome-ignore lint/suspicious/noExplicitAny: allow most generic constructor possible
 export type Constructor<C> = new (...args: any[]) => C;
@@ -56,14 +58,6 @@ export default class EcsWorld {
     this._available++;
   }
 
-  public addComponent<C extends EcsComponent>(
-    component: Constructor<C>,
-    entity: Entity,
-    data: C,
-  ) {
-    this._getComponentSparseMap(component).insert(entity, data);
-  }
-
   /**
    * Check whether the given entity has the given component assigned.
    */
@@ -83,6 +77,26 @@ export default class EcsWorld {
     } catch {
       throw new Error(`Entity does not have component ${component.name}`);
     }
+  }
+
+  public addComponent<C extends EcsComponent>(
+    component: Constructor<C>,
+    entity: Entity,
+    data: C,
+  ) {
+    this._getComponentSparseMap(component).insert(entity, data);
+  }
+
+  /**
+   * Remove the given component from the given entity.
+   *
+   * Return true if successful, false otherwise.
+   */
+  public removeComponent(
+    component: Constructor<EcsComponent>,
+    entity: Entity,
+  ): boolean {
+    return this._getComponentSparseMap(component).delete(entity);
   }
 
   public query<C extends EcsComponent>(
