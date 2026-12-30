@@ -5,7 +5,6 @@ export abstract class EcsComponent {}
 
 // biome-ignore lint/suspicious/noExplicitAny: allow most generic constructor possible
 export type Constructor<C> = new (...args: any[]) => C;
-type EcsComponentData = EcsComponent | null;
 
 export default class EcsWorld {
   private _entities: Entity[] = [];
@@ -17,7 +16,7 @@ export default class EcsWorld {
    * The number of available entities to recycle
    */
   private _available: number = 0;
-  private _components: SparseMap<SparseMap<EcsComponentData>> = new SparseMap();
+  private _components: SparseMap<SparseMap<EcsComponent>> = new SparseMap();
   private _constructorsToComponents: Map<Constructor<EcsComponent>, Entity> =
     new Map();
 
